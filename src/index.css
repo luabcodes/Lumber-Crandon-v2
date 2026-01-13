@@ -1,0 +1,164 @@
+/* =========================
+   GLOBAL RESET & BASE
+========================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #2E2E2E;
+  background-color: #ffffff;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1, h2, h3, h4 {
+  line-height: 1.3;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* =========================
+   HEADER LINKS (GLOBAL)
+========================= */
+
+header a {
+  color: #213547;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 0.8rem;
+  border-radius: 4px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+header a:hover {
+  background-color: #213547;
+  color: #ffffff;
+}
+
+/* =========================
+   HEADER - DESKTOP
+========================= */
+
+.header {
+  width: 100%;
+  background: #0f172a;
+  position: relative;
+}
+
+.desktop-header {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo-desktop {
+  height: 40px;
+}
+
+.desktop-nav a {
+  color: white;
+  margin: 0 8px;
+  font-size: 0.95rem;
+}
+
+.desktop-languages button {
+  background: none;
+  border: 1px solid #334155;
+  color: white;
+  padding: 4px 8px;
+  margin-left: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* =========================
+   HEADER - MOBILE
+========================= */
+
+.mobile-header {
+  display: none;
+  height: 72px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.logo-mobile {
+  height: 30px;
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* MOBILE MENU */
+.mobile-menu {
+  position: absolute;
+  top: 72px;
+  right: 16px;
+  background: #020617;
+  border-radius: 12px;
+  padding: 16px;
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.mobile-menu a {
+  color: white;
+  text-decoration: none;
+}
+
+.languages {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.languages button {
+  flex: 1;
+  padding: 6px;
+  border-radius: 6px;
+  border: none;
+  background: #1e293b;
+  color: white;
+  cursor: pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .desktop-header {
+    display: none;
+  }
+
+  .mobile-header {
+    display: flex;
+  }
+}
