@@ -21,34 +21,33 @@ heroSubtitle:
         aboutTitle: "About Crandon Lumber",
 
        aboutP1:
-  "a regional supplier and exporter of premium lumber and building materials, serving Central America with a strong commitment to operational reliability, regulatory compliance, and long-term commercial partnerships.",
+  "Regional supplier and exporter of premium lumber and building materials, serving Central America with a strong focus on operational reliability, regulatory compliance, and the development of long-term commercial partnerships across the construction and industrial sectors.",
 
+aboutP2:
+  "Headquartered in Guatemala City, Crandon Lumber specializes in the distribution and export of Southern Yellow Pine (SYP) and other carefully selected wood species, sourced directly from established sawmills in the southeastern United States, ensuring consistent availability and traceable origins.",
 
-        aboutP2:
-          "Headquartered in Guatemala City, Crandon Lumber specializes in the distribution and export of Southern Yellow Pine (SYP) and other selected wood species sourced directly from leading sawmills in the southeastern United States and Central America.",
+aboutP3:
+  "Direct collaboration with producers enables strict quality control, standardized product specifications, transparent sourcing practices, and a predictable supply chain designed to support residential, commercial, infrastructure, and industrial projects of varying scale and complexity.",
 
-        aboutP3:
-          "By working directly with producers, we ensure strict quality control, product consistency, transparent sourcing practices, and predictable supply for construction, infrastructure, and industrial projects.",
+       aboutMarketTitle: "Market Focus",
+aboutMarketText:
+  "Crandon Lumber actively serves strategic markets across El Salvador, Mexico, and neighboring Central American countries, with a focus on regions experiencing sustained demand for construction and infrastructure development. El Salvador represents a key growth market due to its dollarized economy, pro-trade policies, and participation in the CAFTA-DR free trade agreement, which facilitates efficient cross-border trade and long-term commercial stability.",
 
-        aboutMarketTitle: "Market Focus",
-        aboutMarketText:
-          "Crandon Lumber actively serves strategic markets including El Salvador, Mexico, and neighboring Central American countries. El Salvador represents a key growth market due to its dollarized economy, pro-trade policies, and participation in the CAFTA-DR free trade agreement.",
+aboutComplianceTitle: "Compliance and Trade Standards",
+aboutComplianceText:
+  "All shipments are conducted in strict accordance with international trade regulations, customs requirements, and applicable phytosanitary standards. Export documentation includes certificates of origin and, when required, USDA APHIS phytosanitary certifications, ensuring regulatory compliance, transparency, and secure market access.",
 
-        aboutComplianceTitle: "Compliance and Trade Standards",
-        aboutComplianceText:
-          "All shipments operate in strict accordance with international trade regulations, customs requirements, and phytosanitary standards. Documentation includes certificates of origin and USDA APHIS phytosanitary certifications when applicable.",
+aboutLogisticsTitle: "Logistics and Supply Chain",
+aboutLogisticsText:
+  "The logistics strategy is designed to prioritize efficiency, reliability, and cargo integrity through strategic partnerships with experienced international freight operators, key ports, and established regional transportation networks, ensuring predictable lead times and consistent delivery performance.",
 
-        aboutLogisticsTitle: "Logistics and Supply Chain",
-        aboutLogisticsText:
-          "Our logistics strategy prioritizes efficiency and reliability through partnerships with experienced international freight operators and established regional transportation networks, ensuring predictable lead times and secure cargo handling.",
+aboutAdvantageTitle: "Competitive Advantage",
+aboutAdvantageText:
+  "A direct sourcing model enables enhanced control over product quality, pricing stability, and supply continuity. By minimizing intermediaries and optimizing procurement processes, this approach delivers dependable, long-term value and scalable solutions to commercial partners.",
 
-        aboutAdvantageTitle: "Competitive Advantage",
-        aboutAdvantageText:
-          "Our direct sourcing model allows us to maintain control over quality, pricing stability, and supply continuity, delivering long-term value and dependable solutions to our commercial partners.",
-
-        aboutCommitmentTitle: "Our Commitment",
-        aboutCommitmentText:
-          "We are committed to building long-term partnerships based on trust, product excellence, and operational transparency, supporting sustainable growth across Central America’s construction and infrastructure sectors.",
+aboutCommitmentTitle: "Our Commitment",
+aboutCommitmentText:
+  "The commitment is centered on building long-term partnerships founded on trust, consistent product excellence, and operational transparency, supporting sustainable growth across Central America’s construction and infrastructure sectors.",
 
         /* ===== PRODUCTS ===== */
         productsTitle: "Our Wood Species",
@@ -121,33 +120,34 @@ heroSubtitle:
         aboutTitle: "Sobre Nosotros",
 
         aboutP1:
-          "Crandon Lumber es un proveedor regional y exportador de madera y materiales de construcción de alta calidad, con un enfoque sólido en la confiabilidad operativa, el cumplimiento normativo y las relaciones comerciales a largo plazo.",
+  "Proveedor regional y exportador de madera y materiales de construcción de alta calidad, con un enfoque sólido en la confiabilidad operativa, el cumplimiento normativo y el desarrollo de relaciones comerciales a largo plazo en el mercado centroamericano.",
 
-        aboutP2:
-          "Con sede en la Ciudad de Guatemala, Crandon Lumber se especializa en la distribución y exportación de Pino Amarillo del Sur (SYP) y otras especies seleccionadas, obtenidas directamente de aserraderos líderes en el sureste de los Estados Unidos y Centroamérica.",
+aboutP2:
+  "Con sede en la Ciudad de Guatemala, Crandon Lumber se especializa en la distribución y exportación de Pino Amarillo del Sur (Southern Yellow Pine – SYP) y otras especies cuidadosamente seleccionadas, obtenidas directamente de aserraderos consolidados en el sureste de los Estados Unidos.",
 
-        aboutP3:
-          "Al trabajar directamente con los productores, garantizamos control estricto de calidad, consistencia del producto, prácticas de abastecimiento transparentes y un suministro confiable.",
+aboutP3:
+  "La colaboración directa con los productores permite un estricto control de calidad, especificaciones consistentes de producto, prácticas de abastecimiento transparentes y una cadena de suministro confiable diseñada para atender proyectos residenciales, comerciales e industriales.",
+
 
         aboutMarketTitle: "Enfoque de Mercado",
-        aboutMarketText:
-          "Crandon Lumber atiende mercados estratégicos como El Salvador, México y otros países de Centroamérica. El Salvador destaca por su economía dolarizada, políticas pro comercio y su participación en el tratado CAFTA-DR.",
+aboutMarketText:
+  "Crandon Lumber atiende mercados estratégicos en El Salvador, México y otros países de Centroamérica, con un enfoque en economías orientadas al comercio y al desarrollo de infraestructura. El Salvador se destaca por su economía dolarizada, políticas pro comercio y su participación en el acuerdo CAFTA-DR, lo que facilita operaciones transfronterizas eficientes y relaciones comerciales estables.",
 
-        aboutComplianceTitle: "Cumplimiento y Normativas Comerciales",
-        aboutComplianceText:
-          "Todos los envíos cumplen estrictamente con las regulaciones internacionales de comercio, requisitos aduaneros y normativas fitosanitarias, incluyendo certificaciones USDA APHIS cuando corresponde.",
+aboutComplianceTitle: "Cumplimiento y Normativas Comerciales",
+aboutComplianceText:
+  "Todos los envíos cumplen rigurosamente con las regulaciones internacionales de comercio, los requisitos aduaneros y las normativas fitosanitarias aplicables. Esto incluye, cuando corresponde, certificaciones emitidas por USDA APHIS, garantizando procesos de exportación transparentes, seguros y alineados con los estándares regulatorios de cada mercado.",
 
-        aboutLogisticsTitle: "Logística y Cadena de Suministro",
-        aboutLogisticsText:
-          "Nuestra estrategia logística garantiza eficiencia y confiabilidad mediante alianzas con operadores logísticos internacionales y redes regionales de transporte consolidadas.",
+aboutLogisticsTitle: "Logística y Cadena de Suministro",
+aboutLogisticsText:
+  "La estrategia logística está diseñada para garantizar eficiencia, trazabilidad y confiabilidad a lo largo de toda la cadena de suministro, mediante alianzas con operadores logísticos internacionales, puertos estratégicos y redes regionales de transporte consolidadas, asegurando entregas puntuales y continuidad operativa.",
 
-        aboutAdvantageTitle: "Ventaja Competitiva",
-        aboutAdvantageText:
-          "El modelo de abastecimiento directo nos permite mantener control sobre la calidad, estabilidad de precios y continuidad del suministro, ofreciendo valor sostenible a largo plazo.",
+aboutAdvantageTitle: "Ventaja Competitiva",
+aboutAdvantageText:
+  "El modelo de abastecimiento directo permite un mayor control sobre la calidad del producto, estabilidad de precios y continuidad del suministro. Este enfoque reduce intermediarios, optimiza costos y genera valor sostenible a largo plazo para socios comerciales y clientes finales.",
 
-        aboutCommitmentTitle: "Nuestro Compromiso",
-        aboutCommitmentText:
-          "Estamos comprometidos con la construcción de alianzas duraderas basadas en la confianza, la calidad del producto y la excelencia operativa.",
+aboutCommitmentTitle: "Nuestro Compromiso",
+aboutCommitmentText:
+  "El compromiso se centra en la construcción de alianzas comerciales duraderas, basadas en la confianza mutua, la consistencia en la calidad del producto y la excelencia operativa, apoyando el crecimiento sostenido de los proyectos y mercados atendidos.",
 
         /* ===== PRODUCTS ===== */
         productsTitle: "Nuestras Especies de Madera",
