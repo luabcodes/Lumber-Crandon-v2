@@ -12,15 +12,17 @@ i18n.use(initReactI18next).init({
         language: "Language",
 
         /* ===== HERO ===== */
-        heroTitle: "Crandon Lumber",
-        heroSubtitle:
-          "Distribution and export of high-quality lumber and building materials for international markets, supporting construction, industrial, and infrastructure projects across Central America.",
+       heroTitle: "Crandon Lumber",
+heroSubtitle:
+  "Specializing in the distribution and export of premium lumber and building materials for international markets, supporting construction, industrial, and infrastructure projects throughout Central America.",
+
 
         /* ===== ABOUT ===== */
-        aboutTitle: "About Us",
+        aboutTitle: "About Crandon Lumber",
 
-        aboutP1:
-          "Crandon Lumber is a regional supplier and exporter of premium lumber and building materials, serving Central America with a strong focus on operational reliability, regulatory compliance, and long-term commercial partnerships.",
+       aboutP1:
+  "a regional supplier and exporter of premium lumber and building materials, serving Central America with a strong commitment to operational reliability, regulatory compliance, and long-term commercial partnerships.",
+
 
         aboutP2:
           "Headquartered in Guatemala City, Crandon Lumber specializes in the distribution and export of Southern Yellow Pine (SYP) and other selected wood species sourced directly from leading sawmills in the southeastern United States and Central America.",

@@ -20,8 +20,9 @@ export default function About() {
       </h2>
 
       <p style={{ marginBottom: "1.8rem", fontSize: "1rem", color: "#333333" }}>
-        <strong>Crandon Lumber</strong> {t("aboutP1")}
-      </p>
+  <strong>We are</strong> {t("aboutP1")}
+</p>
+
 
       <p style={{ marginBottom: "2.5rem", fontSize: "1rem", color: "#333333" }}>
         {t("aboutP2")}
